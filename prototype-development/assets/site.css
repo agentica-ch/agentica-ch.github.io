@@ -283,7 +283,8 @@ h3 { font: 400 calc(28px * var(--display-scale))/1.15 var(--serif); margin: 18px
 .steps strong { font: 400 26px/1.2 var(--serif); display: block; }
 .steps span { color: var(--muted); font-size: 16px; }
 
-.about { display: grid; grid-template-columns: 240px 1fr; gap: 40px; }
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.duo .portrait { max-width: 240px; }
 .portrait { aspect-ratio: 1 / 1; border: 1px solid var(--rule); }
 .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .facts { list-style: none; padding: 0; margin-top: 28px; border-top: 1px solid var(--rule); }
@@ -319,7 +320,7 @@ footer a { margin-left: 24px; }
   section.block { padding: 64px 0; }
   .cols3 { grid-template-columns: 1fr; }
   .cols3 > div, .cols3 > div + div { padding: 24px 0; border-right: 0; border-bottom: 1px solid var(--rule); }
-  .about { grid-template-columns: 1fr; }
+  .duo { grid-template-columns: 1fr; }
   .form { grid-template-columns: 1fr; }
   .portrait { max-width: 240px; }
   footer a { margin: 0 24px 0 0; }
