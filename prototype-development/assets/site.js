@@ -3,7 +3,9 @@
 (function () {
   const c = document.getElementById('graph'), x = c.getContext('2d');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const INK = '#111111', ACC = '#0F766E', PAPER = '#F6F5F1', MUTED = '#5d5c57';
+  // Farben der Seite (site.css), damit die Zeichnung jeder Variante folgt.
+  const css = getComputedStyle(document.documentElement), tone = n => css.getPropertyValue(n).trim();
+  const INK = tone('--ink'), ACC = tone('--accent'), PAPER = tone('--paper'), MUTED = tone('--muted');
   const h = Math.sqrt(3) / 2;
   // Beschriftungen in der Sprache der Seite: sechs Ringschritte, dann drei Ressourcen.
   const T = c.dataset.labels.split('|');

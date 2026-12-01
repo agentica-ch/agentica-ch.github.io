@@ -1,33 +1,97 @@
 @font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Newsreader';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(/assets/fonts/instrument-serif-latin-ext-italic.woff2) format('woff2');
+  src: url(/prototype-development/assets/fonts/newsreader-latin-ext-italic.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Newsreader';
   font-style: italic;
   font-weight: 400;
   font-display: swap;
-  src: url(/assets/fonts/instrument-serif-latin-italic.woff2) format('woff2');
+  src: url(/prototype-development/assets/fonts/newsreader-latin-italic.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Newsreader';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/assets/fonts/instrument-serif-latin-ext.woff2) format('woff2');
+  src: url(/prototype-development/assets/fonts/newsreader-latin-ext.woff2) format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 @font-face {
-  font-family: 'Instrument Serif';
+  font-family: 'Newsreader';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url(/assets/fonts/instrument-serif-latin.woff2) format('woff2');
+  src: url(/prototype-development/assets/fonts/newsreader-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Besley';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/besley-latin-ext-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Besley';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/besley-latin-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Besley';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/besley-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Besley';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/besley-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/fraunces-latin-ext-italic.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/fraunces-latin-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/fraunces-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Fraunces';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/prototype-development/assets/fonts/fraunces-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
@@ -112,15 +176,38 @@
 }
 
 :root {
-  --paper: #F6F5F1;
-  --ink: #111111;
-  --muted: #5d5c57;
-  --rule: #d9d7cf;
-  --accent: #0F766E;
-  --serif: "Instrument Serif", Georgia, serif;
+  --paper: #F4F6F9;
+  --ink: #13181F; /* Grund des Logos */
+  --muted: #565C68;
+  --rule: #D5D9E0;
+  --accent: #1F45D8;
+  --serif: "Newsreader", Georgia, serif;
+  --display-scale: 1;
   --sans: Inter, system-ui, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
 }
+/* Vorschau: zur Wahl stehende Varianten (assets/looks.js). Nach dem Entscheid bleibt eine in :root. */
+:root[data-look="karmin"] {
+  --paper: #FAFAFA;
+  --muted: #5C5C5C;
+  --rule: #DCDCDC;
+  --accent: #B5123E;
+  --serif: "Besley", Georgia, serif;
+  --display-scale: .84;
+}
+:root[data-look="messing"] {
+  color-scheme: dark;
+  --paper: #13181F;
+  --ink: #EEEBE3;
+  --muted: #A4A9B2;
+  --rule: #2D3541;
+  --accent: #E6B43C;
+  --serif: "Fraunces", Georgia, serif;
+  --display-scale: .94;
+}
+.looks { position: fixed; z-index: 10; left: 50%; bottom: 16px; transform: translateX(-50%); display: flex; gap: 4px; padding: 4px; max-width: calc(100vw - 16px); background: var(--ink); font: 500 13px/1 var(--sans); white-space: nowrap; }
+.looks a { padding: 9px 12px; color: var(--paper); text-decoration: none; }
+.looks a[aria-current] { background: var(--paper); color: var(--ink); }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-behavior: smooth; }
 body { background: var(--paper); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
@@ -151,7 +238,7 @@ nav a i { font: 500 11px/1 var(--mono); font-style: normal; color: var(--accent)
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--rule); }
 .hero .grid { align-items: center; min-height: 640px; padding-top: 72px; padding-bottom: 64px; }
 .hero-text { grid-column: 1 / span 7; position: relative; z-index: 1; }
-h1 { font: 400 clamp(44px, 6.2vw, 86px)/1.02 var(--serif); letter-spacing: -.01em; margin: 28px 0 28px; text-wrap: balance; }
+h1 { font: 400 calc(clamp(44px, 6.2vw, 86px) * var(--display-scale))/1.02 var(--serif); letter-spacing: -.01em; margin: 28px 0 28px; text-wrap: balance; }
 h1 em { font-style: italic; color: var(--accent); }
 .sub { font-size: 20px; line-height: 1.5; color: var(--muted); max-width: 34em; }
 .cta { display: inline-block; margin-top: 36px; padding: 16px 26px; background: var(--ink); color: var(--paper); text-decoration: none; font-weight: 500; font-size: 15px; }
@@ -177,10 +264,10 @@ h2 .plus { color: var(--accent); }
 p + p { margin-top: 1em; }
 
 .cols3 { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); }
-.cols3 > div { padding: 24px 24px 8px 0; border-right: 1px solid var(--rule); }
+.cols3 > div { min-width: 0; padding: 24px 24px 8px 0; border-right: 1px solid var(--rule); }
 .cols3 > div + div { padding-left: 24px; }
 .cols3 > div:last-child { border-right: 0; }
-h3 { font: 400 28px/1.15 var(--serif); margin: 18px 0 10px; }
+h3 { font: 400 calc(28px * var(--display-scale))/1.15 var(--serif); margin: 18px 0 10px; hyphens: auto; overflow-wrap: break-word; }
 .who { font-size: 14px; color: var(--muted); margin-bottom: 12px; }
 .note { margin-top: 28px; font: 500 12px/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
 
@@ -208,6 +295,7 @@ h3 { font: 400 28px/1.15 var(--serif); margin: 18px 0 10px; }
 .form .wide { grid-column: 1 / -1; }
 .form .label { display: block; margin-bottom: 10px; }
 .form input, .form select, .form textarea { width: 100%; padding: 10px 0; border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: transparent; color: var(--ink); font: 400 17px/1.4 var(--sans); }
+.form option { background: var(--paper); color: var(--ink); }
 .form textarea { resize: vertical; border: 1px solid var(--ink); padding: 12px; }
 .form input:focus, .form select:focus, .form textarea:focus { outline: 0; border-color: var(--accent); box-shadow: 0 1px 0 var(--accent); }
 .form .cta { margin-top: 8px; border: 0; cursor: pointer; font-family: var(--sans); }
@@ -222,6 +310,7 @@ footer a { margin-left: 24px; }
 @media (max-width: 860px) {
   .wrap { padding: 0 16px; }
   nav a:not(.keep) { display: none; }
+  .looks span { display: none; }
   .lang { border: 0; padding: 0; }
   .hero .grid { min-height: 0; padding-top: 48px; padding-bottom: 48px; }
   .hero-text, .hero-graph, .block .head, .block .body { grid-column: 1 / -1; }
